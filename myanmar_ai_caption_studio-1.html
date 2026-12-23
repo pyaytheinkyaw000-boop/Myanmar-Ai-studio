@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="my">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="မြန်မာ Facebook နဲ့ TikTok အတွက် Caption, Hashtag, ကြော်ငြာစာသား ဖန်တီးပေးတဲ့ အခမဲ့ကိရိယာ။">
+<title>စာတတ် AI Studio — Myanmar Caption Maker</title>
+<style>
+:root{--bg:#0b1020;--panel:#141c32;--line:#293653;--text:#f4f6ff;--muted:#aab5d0;--a:#8b7cff;--b:#42d6bd}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#1c2450 0,#0b1020 55%);color:var(--text);font-family:system-ui,"Noto Sans Myanmar",sans-serif;line-height:1.65}
+.wrap{max-width:900px;margin:auto;padding:22px 16px 60px}.top{display:flex;align-items:center;justify-content:space-between;gap:12px}.logo{font-weight:900;font-size:20px}.tag{font-size:12px;color:#b9b1ff;border:1px solid #51488c;border-radius:99px;padding:4px 10px}
+.hero{text-align:center;padding:42px 8px 25px}.hero h1{font-size:clamp(28px,6vw,46px);line-height:1.25;margin:0 0 12px}.grad{background:linear-gradient(90deg,#a69aff,#53e5cc);color:transparent;background-clip:text}.hero p{color:var(--muted);margin:0 auto;max-width:600px}
+.card{background:linear-gradient(145deg,rgba(25,35,61,.97),rgba(17,24,43,.97));border:1px solid var(--line);border-radius:20px;padding:20px;margin:16px 0;box-shadow:0 15px 45px #0003}
+label{display:block;font-weight:700;margin:12px 0 6px}input,select,textarea{width:100%;border:1px solid #354364;border-radius:12px;background:#0d1529;color:white;padding:13px;font:inherit;outline:none}input:focus,select:focus,textarea:focus{border-color:var(--a)}.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+button{border:0;border-radius:12px;padding:13px 17px;font:inherit;font-weight:800;cursor:pointer}.primary{background:linear-gradient(90deg,#8878ff,#4edbc3);color:#08111d;width:100%;margin-top:17px}.secondary{background:#273454;color:white;border:1px solid #3b4a70}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}.actions button{flex:1;min-width:130px}
+.result{white-space:pre-wrap;min-height:150px;background:#0b1326;border:1px solid #344365;border-radius:14px;padding:16px;color:#f3f5ff}.small{font-size:13px;color:var(--muted)}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.step{background:#101a30;border:1px solid var(--line);border-radius:14px;padding:14px}.step b{color:#9c91ff}.foot{text-align:center;color:#8995b2;font-size:12px;margin-top:30px}
+@media(max-width:600px){.grid,.steps{grid-template-columns:1fr}.card{padding:16px}.hero{padding-top:30px}}
+</style></head>
+<body><main class="wrap">
+<header class="top"><div class="logo">✨ စာတတ် AI Studio</div><span class="tag">အခမဲ့ စမ်းသုံးနိုင်သည်</span></header>
+<section class="hero"><h1>ရောင်းအားတက်စေမယ့်<br><span class="grad">မြန်မာ Caption</span> ဖန်တီးပါ</h1><p>Facebook Page၊ TikTok နဲ့ Online Shop အတွက် ကြော်ငြာစာသား၊ Caption နဲ့ Hashtag တွေကို စက္ကန့်ပိုင်းအတွင်း ရယူပါ။</p></section>
+<section class="card">
+<h2>🪄 Caption ဖန်တီးရန်</h2>
+<div class="grid"><div><label for="kind">လုပ်ငန်းအမျိုးအစား</label><select id="kind"><option value="အဝတ်အထည်">အဝတ်အထည်</option><option value="အလှကုန်">အလှကုန်</option><option value="စားသောက်ကုန်">စားသောက်ကုန်</option><option value="ဖုန်းနှင့်အီလက်ထရွန်နစ်">ဖုန်းနှင့် အီလက်ထရွန်နစ်</option><option value="ဂိမ်းဝန်ဆောင်မှု">ဂိမ်းဝန်ဆောင်မှု</option><option value="အခြားဝန်ဆောင်မှု">အခြားဝန်ဆောင်မှု</option></select></div>
+<div><label for="tone">စာသားပုံစံ</label><select id="tone"><option value="ချစ်စရာကောင်းပြီး ရင်းနှီးသော">ချစ်စရာ / ရင်းနှီးသော</option><option value="ပရော်ဖက်ရှင်နယ်">ပရော်ဖက်ရှင်နယ်</option><option value="အရေးတကြီး ဝယ်ယူချင်စေသော">အရောင်းမြှင့်တင်ရေး</option><option value="ရိုးရှင်းပြီး ယုံကြည်စိတ်ချရသော">ရိုးရှင်း / ယုံကြည်စိတ်ချရသော</option></select></div></div>
+<label for="product">ကုန်ပစ္စည်း / ဝန်ဆောင်မှုအမည်</label><input id="product" placeholder="ဥပမာ - နွေရာသီ T-shirt">
+<div class="grid"><div><label for="price">ဈေးနှုန်း (မထည့်လည်းရ)</label><input id="price" placeholder="ဥပမာ - ၁၅,၀၀၀ ကျပ်"></div><div><label for="deal">အထူးအချက်</label><input id="deal" placeholder="ဥပမာ - ပို့ခအခမဲ့"></div></div>
+<label for="audience">ဘယ်သူတွေကို ရောင်းချမလဲ?</label><input id="audience" placeholder="ဥပမာ - လူငယ်များ၊ ကျောင်းသားများ">
+<button class="primary" onclick="makeCaption()">✨ Caption ဖန်တီးမယ်</button>
+</section>
+<section class="card"><h2>📋 သင့် Caption</h2><div id="result" class="result">အပေါ်မှာ အချက်အလက်ဖြည့်ပြီး “Caption ဖန်တီးမယ်” ကိုနှိပ်ပါ။</div><div class="actions"><button class="secondary" onclick="copyText()">စာသားကူးယူရန်</button><button class="secondary" onclick="makeCaption()">နောက်တစ်မျိုးဖန်တီးရန်</button></div><p class="small">မှတ်ချက် - ဒီအခမဲ့ဗားရှင်းသည် Template အခြေခံ စာသားဖန်တီးကိရိယာဖြစ်ပြီး အွန်လိုင်း AI API မချိတ်ဆက်ထားပါ။</p></section>
+<section class="card"><h2>💡 ဒီ Website ကနေ ဘယ်လိုဝင်ငွေရှာမလဲ?</h2><div class="steps"><div class="step"><b>၁။ လူသိများအောင်လုပ်</b><br><span class="small">Facebook Page / TikTok မှာ အခမဲ့ကိရိယာကို မျှဝေပါ။</span></div><div class="step"><b>၂။ ဝန်ဆောင်မှုရောင်း</b><br><span class="small">ဆိုင်များအတွက် လစဉ် Caption Pack၊ ကြော်ငြာစာသား စိတ်ကြိုက်ရေးပေးပါ။</span></div><div class="step"><b>၃။ ကြော်ငြာထည့်</b><br><span class="small">အသုံးပြုသူများလာမှ သင့်တော်သော ကြော်ငြာကွန်ရက်၏ စည်းမျဉ်းနှင့် အရည်အချင်းကို စစ်ပြီး လျှောက်ပါ။</span></div></div></section>
+<footer class="foot">စာတတ် AI Studio · Demo MVP · အခမဲ့ Static Website</footer>
+</main>
+<script>
+function makeCaption(){
+ const kind=document.getElementById('kind').value,tone=document.getElementById('tone').value;
+ const product=document.getElementById('product').value.trim()||kind;
+ const price=document.getElementById('price').value.trim(),deal=document.getElementById('deal').value.trim(),aud=document.getElementById('audience').value.trim()||'ချစ်မိတ်ဆွေများ';
+ const open=tone==='အရေးတကြီး ဝယ်ယူချင်စေသော'?'🔥 အခုပဲ လက်မလွတ်သင့်တဲ့ အခွင့်အရေးပါ!':tone==='ပရော်ဖက်ရှင်နယ်'?'✨ အရည်အသွေးနှင့် ဝန်ဆောင်မှုကို ဦးစားပေးထားပါတယ်။':tone==='ရိုးရှင်းပြီး ယုံကြည်စိတ်ချရသော'?'မင်္ဂလာပါ။ ယုံကြည်စိတ်ချစွာ မှာယူနိုင်ပါတယ်။':'💖 ချစ်စရာကောင်းတဲ့ ပစ္စည်းလေးတစ်ခု မိတ်ဆက်ပေးပါရစေ။';
+ let s=`${open}\n\n${aud} အတွက် ${product} လေး ရောက်ရှိနေပါပြီ။\n\n✅ ${kind} အမျိုးအစား\n✅ အသုံးပြုရလွယ်ကူပြီး စိတ်ကျေနပ်မှုရစေမယ့် ရွေးချယ်မှု\n${deal?'✅ '+deal+'\n':''}${price?'💰 ဈေးနှုန်း - '+price+'\n':''}\n📩 အသေးစိတ်သိရှိရန် Page Messenger မှာ ဆက်သွယ်မေးမြန်းနိုင်ပါတယ်။\n\n#${kind.replace(/\s/g,'')} #OnlineShop #MyanmarShop #မှာယူရန်`;
+ document.getElementById('result').textContent=s;
+}
+function copyText(){const t=document.getElementById('result').textContent;if(!t||t.startsWith('အပေါ်မှာ'))return;navigator.clipboard.writeText(t).then(()=>alert('စာသားကူးယူပြီးပါပြီ။')).catch(()=>alert('စာသားကို ဖိထားပြီး Copy လုပ်ပါ။'));}
+</script></body></html>
